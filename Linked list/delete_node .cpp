@@ -1,6 +1,6 @@
 Node* delete_node(int val, Node* head){
     
-    if(head != nullptr && head->val = val){
+    if(head != nullptr && head->val == val){
         Node* temp = head;
         head = head->next;
         delete temp;
@@ -9,7 +9,7 @@ Node* delete_node(int val, Node* head){
     
     Node* curr = head;
     Node* prev = nullptr;
-    while(curr != nullptr && curr->val != value){
+    while(curr != nullptr && curr->val != val){
         prev = curr;
         curr = curr->next;
     }
